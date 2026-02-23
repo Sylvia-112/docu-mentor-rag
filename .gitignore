@@ -1,4 +1,4 @@
-# Ignore Python virtual environment that contails installed packages
+# Ignore Python virtual environment that contains installed packages
 .venv/
 venv/
 
