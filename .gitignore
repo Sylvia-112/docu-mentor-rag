@@ -1,0 +1,20 @@
+# Ignore Python virtual environment that contails installed packages
+.venv/
+venv/
+
+# Ignore Python directory containing Python cache files that are automatically generated, temporary, locally specific
+__pycache__/
+*.pyc
+
+# Ignore environment variables (sensitive information) such as api key
+.env
+
+# Ignore generated local files (and all files ending in these specific extensions)
+index.json
+*.sqlite
+*.db
+
+# Ignore MacOS files and IDE settings
+.DS_Store
+.idea/
+*.iml
